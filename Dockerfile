@@ -12,7 +12,7 @@ RUN set -eux \
     && groupadd -r keycloak --gid=1029 \
     && useradd -r -g keycloak --uid=1029 -d /opt/keycloak keycloak
 
-ENV KEYCLOAK_VERSION=26.8.2 \
+ENV KEYCLOAK_VERSION=26.8.4 \
     DCM4CHE_VERSION=5.36.0
 
 RUN cd $HOME \
